@@ -2,8 +2,8 @@ import Link from "next/link";
 
 export default function Home() {
   return (
-    <main className="min-h-screen flex flex-col items-center justify-center gap-6 p-8 text-center">
-      <h1 className="text-4xl font-bold tracking-tight">
+    <main className="min-h-screen bg-cyan-500 flex flex-col items-center justify-center gap-6 p-8 text-center">
+      <h1 className="text-4xl text-red-600 font-bold tracking-tight">
         Catat Uang, Tanpa Ribet
       </h1>
       <p className="max-w-md text-muted-foreground">
